@@ -61,6 +61,14 @@ onMounted(() => {
 
 const skills = [
   {
+    logo: image('logos/python.svg'),
+    name: 'Python',
+  },
+  {
+    logo: image('logos/django.svg'),
+    name: 'Django',
+  },
+  {
     logo: image('logos/laravel.svg'),
     name: 'Laravel',
   },
