@@ -1,5 +1,8 @@
 <template>
-  <div class="select-none w-full bg-white pointer-events-none">
+  <div
+    class="skills-carousel-fade select-none bg-white"
+    aria-hidden="true"
+  >
     <swiper-container
       class="grid items-center | skills-carousel"
       :init="false"
@@ -7,13 +10,13 @@
       <swiper-slide
         v-for="skill in skills"
         :key="skill.name"
-        class="border-r border-gray-600"
+        class="swiper-no-swiping border-r border-gray-600"
       >
-        <div class="flex justify-center items-center p-2 h-full">
+        <div class="flex justify-center items-center p-1.5 h-full">
           <img
             :src="skill.logo"
-            :aria-label="skill.name"
-            class="max-w-10 max-h-3"
+            alt=""
+            class="max-w-7.5 max-h-2.25 transition duration-300 [@media(hover:hover)]:grayscale [@media(hover:hover)]:opacity-60 hover:grayscale-0 hover:opacity-100"
           />
         </div>
       </swiper-slide>
@@ -55,11 +58,23 @@ onMounted(() => {
     ],
   };
 
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    delete (params as Partial<typeof params>).autoplay;
+  }
+
   Object.assign(swiperEl, params);
   swiperEl.initialize();
 });
 
 const skills = [
+  {
+    logo: image('logos/php.svg'),
+    name: 'PHP',
+  },
+  {
+    logo: image('logos/laravel.svg'),
+    name: 'Laravel',
+  },
   {
     logo: image('logos/python.svg'),
     name: 'Python',
@@ -69,8 +84,8 @@ const skills = [
     name: 'Django',
   },
   {
-    logo: image('logos/laravel.svg'),
-    name: 'Laravel',
+    logo: image('logos/javascript.svg'),
+    name: 'JavaScript',
   },
   {
     logo: image('logos/vuejs.svg'),
@@ -118,3 +133,9 @@ const skills = [
   },
 ];
 </script>
+
+<style scoped>
+.skills-carousel-fade {
+  mask-image: linear-gradient(to right, transparent, #000 10%, #000 90%, transparent);
+}
+</style>

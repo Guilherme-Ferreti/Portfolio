@@ -17,17 +17,24 @@
         <span><span class="text-primary">Fullstack</span> Developer</span>
       </h1>
       <p>
-        Web developer with over 6 years of experience specializing in PHP, with a strong focus on
-        Laravel and Vue.js, leveraging AI-Augmented Development for building dynamic, scalable,
-        accessible (a11y), and high-performance applications.
+        Fullstack developer with over {{ yearsOfExperience }} years of experience in PHP and
+        Laravel, plus Python and Django, building front ends with Vue.js. I'm experienced with
+        agentic workflows: I plan the work and guide tools like Claude Code through it, while
+        staying fully responsible for the architecture, code quality and accessibility of everything
+        I ship.
       </p>
     </div>
+    <SkillsCarousel class="-mx-2 -mb-2 mt-2 border-t border-gray-600 lg:-mx-4 lg:-mb-4 lg:mt-4" />
   </AppSection>
 </template>
 
 <script setup lang="ts">
 import { AppSectionId } from '@/enums/AppSectionId';
+import { careerStartYear, yearsSince } from '@/utils';
 import AppSection from './AppSection.vue';
+import SkillsCarousel from './SkillsCarousel.vue';
+
+const yearsOfExperience = yearsSince(careerStartYear);
 </script>
 
 <style scoped>

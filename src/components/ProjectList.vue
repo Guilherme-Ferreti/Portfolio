@@ -17,7 +17,7 @@ const projects: Project[] = [
   {
     name: 'Pokémon Deluxe',
     description:
-      'A browser Pokémon adventure where every Pokémon can be the strongest. Explore, battle and catch them all! Work in progress.',
+      'A browser Pokémon adventure where every Pokémon can be the strongest. Explore, battle and catch them all!',
     image: image('projects/pokemon-deluxe.webp'),
     technologies: [
       technologies.laravel,

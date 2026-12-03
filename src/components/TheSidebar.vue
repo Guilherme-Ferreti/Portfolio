@@ -41,7 +41,7 @@
         <span>{{ info.value }}</span>
       </div>
       <hr class="divider" />
-      <span class="sidebar__section-title">Languages</span>
+      <span class="sidebar__section-title">Spoken Languages</span>
       <ul
         class="w-full"
         role="list"
@@ -58,31 +58,14 @@
         </li>
       </ul>
       <hr class="divider" />
-      <span class="sidebar__section-title">Skills</span>
-      <ul
-        class="w-full"
-        role="list"
-      >
-        <li
-          v-for="skill in profile.skills"
-          class="mb-0.5"
-        >
-          <div class="flex justify-between mb-0.25">
-            <span>{{ skill.label }}</span>
-            <span>{{ skill.value }}%</span>
-          </div>
-          <AppProgressBar :percentage="skill.value" />
-        </li>
-      </ul>
-      <hr class="divider" />
-      <span class="sidebar__section-title">Extra Skills</span>
+      <span class="sidebar__section-title">Practices</span>
       <ul
         class="w-full list-inside"
         role="list"
         :style="`list-style-image: url('${squareIconUrl}');`"
       >
-        <li v-for="skill in profile.extraSkills">
-          <span class="ml-[1ch]">{{ skill }}</span>
+        <li v-for="practice in profile.practices">
+          <span class="ml-[1ch]">{{ practice }}</span>
         </li>
       </ul>
       <hr class="divider" />
@@ -109,7 +92,7 @@
 
 <script setup lang="ts">
 import { useLayoutStore } from '@/stores/layout';
-import { image } from '@/utils';
+import { ageOn, image } from '@/utils';
 import {
   IconBrandGithubFilled,
   IconBrandLinkedinFilled,
@@ -161,7 +144,7 @@ const profile = {
   generalInfo: [
     {
       label: 'Age',
-      value: new Date().getFullYear() - new Date('2001-03-28').getFullYear(),
+      value: ageOn(new Date(), new Date(2001, 2, 28)),
     },
     {
       label: 'Address',
@@ -180,43 +163,15 @@ const profile = {
       percentage: 90,
     },
   ],
-  skills: [
-    {
-      label: 'PHP',
-      value: 100,
-    },
-    {
-      label: 'Laravel',
-      value: 100,
-    },
-    {
-      label: 'Vue.js',
-      value: 100,
-    },
-    {
-      label: 'Tailwind CSS',
-      value: 100,
-    },
-    {
-      label: 'AI Workflows',
-      value: 100,
-    },
-    {
-      label: 'Typescript',
-      value: 100,
-    },
-  ],
-  extraSkills: [
+  practices: [
     'AI-driven development',
-    'Restful APIs',
-    'Unit Testing, Static Analysis',
-    'Git Knowledge',
+    'RESTful APIs',
+    'Unit testing & static analysis',
+    'Accessibility (a11y)',
+    'Git',
     'SCRUM',
-    'SASS, BEM',
-    'MySQL, MongoDB',
-    'Docker',
-    'FilamentPHP',
-    'Vite, Pinia, VueRouter',
+    'BEM',
+    'Vite, Pinia, Vue Router',
   ],
 };
 

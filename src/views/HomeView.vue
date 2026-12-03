@@ -5,12 +5,12 @@
       :id="AppSectionId.SKILLS"
       title="My Skills"
     >
-      <SkillsCarousel />
+      <SkillList />
     </AppSection>
     <AppSection
       :id="AppSectionId.PROJECTS"
       title="My Projects"
-      description="Dive into a collection of projects that showcase my technical skills and problem-solving approach. These works demonstrate my hands-on experience applying technologies like Laravel and Vue.js to solve real-world challenges."
+      description="Personal projects I designed and built end to end. Each one links to its source code on GitHub, and most have a live demo you can try."
     >
       <ProjectList />
     </AppSection>
@@ -33,7 +33,7 @@
 import AppSection from '@/components/AppSection.vue';
 import EducationHistory from '@/components/EducationHistory.vue';
 import ProjectList from '@/components/ProjectList.vue';
-import SkillsCarousel from '@/components/SkillsCarousel.vue';
+import SkillList from '@/components/SkillList.vue';
 import TheHero from '@/components/TheHero.vue';
 import WorkHistory from '@/components/WorkHistory.vue';
 import { AppSectionId } from '@/enums/AppSectionId';
