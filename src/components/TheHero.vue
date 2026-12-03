@@ -14,10 +14,10 @@
         id="hero__heading"
       >
         <span>I'm Guilherme Ferreti</span>
-        <span><span class="text-primary">Fullstack</span> Developer</span>
+        <span><span class="text-primary">Full Stack</span> Engineer</span>
       </h1>
       <p>
-        Fullstack developer with over {{ yearsOfExperience }} years of experience in PHP and
+        Full stack engineer with over {{ yearsOfExperience }} years of experience in PHP and
         Laravel, plus Python and Django, building front ends with Vue.js. I'm experienced with
         agentic workflows: I plan the work and guide tools like Claude Code through it, while
         staying fully responsible for the architecture, code quality and accessibility of everything

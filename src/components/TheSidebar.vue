@@ -21,7 +21,7 @@
         alt="Guilherme's profile picture"
       />
       <span class="text-dark text-xl text-trim text-center">Guilherme Ferreti</span>
-      <span class="text-trim text-center">Fullstack Developer</span>
+      <span class="text-trim text-center">Full Stack Engineer</span>
       <ul class="flex gap-0.5">
         <li v-for="icon in profile.socialIcons">
           <AppLink
