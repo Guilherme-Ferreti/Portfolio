@@ -1,9 +1,13 @@
 <template>
   <AppSection
     :id="AppSectionId.HERO"
-    class="bg-white p-2 lg:p-4 @container"
+    class="relative isolate overflow-hidden bg-white p-2 lg:p-4 @container"
     aria-labelledby="hero__heading"
   >
+    <div
+      aria-hidden="true"
+      class="hero-bg pointer-events-none absolute inset-0 -z-10"
+    />
     <div class="@xl:w-[70%]">
       <h1
         class="text-dark text-4xl/2.75 font-bold mb-1 flex flex-col"
@@ -25,3 +29,11 @@
 import { AppSectionId } from '@/enums/AppSectionId';
 import AppSection from './AppSection.vue';
 </script>
+
+<style scoped>
+.hero-bg {
+  background-image: radial-gradient(var(--color-gray-600) 1px, transparent 1px);
+  background-size: 20px 20px;
+  mask-image: radial-gradient(ellipse at 80% 50%, #000 25%, transparent 75%);
+}
+</style>
