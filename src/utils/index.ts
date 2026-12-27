@@ -8,10 +8,10 @@ export const technologies = {
     iconPath: image('icons/css.svg'),
     color: '#1172B8',
   },
-  django: {
-    name: 'Django',
-    iconPath: image('icons/django.svg'),
-    color: '#0C4B33',
+  nestjs: {
+    name: 'NestJS',
+    iconPath: image('icons/nestjs.svg'),
+    color: '#E0234E',
   },
   docker: {
     name: 'Docker',
@@ -22,11 +22,6 @@ export const technologies = {
     name: 'FilamentPHP',
     iconPath: image('icons/filamentphp.svg'),
     color: '#FDAE4B',
-  },
-  flask: {
-    name: 'Flask',
-    iconPath: image('icons/flask.svg'),
-    color: '#3B808B',
   },
   html: {
     name: 'HTML',
@@ -77,11 +72,6 @@ export const technologies = {
     name: 'PHPUnit',
     iconPath: image('icons/phpunit.svg'),
     color: '#3C9CD7',
-  },
-  python: {
-    name: 'Python',
-    iconPath: image('icons/python.svg'),
-    color: '#3776AB',
   },
   sass: {
     name: 'SASS',
@@ -147,14 +137,13 @@ function skill(technology: Technology, since: number) {
 export const skills = {
   languages: [
     skill(technologies.php, careerStartYear),
-    skill(technologies.python, 2024),
     skill(technologies.javascript, 2020),
     skill(technologies.typescript, 2021),
     skill(technologies.sql, 2020),
   ],
   frameworksAndTools: [
     skill(technologies.laravel, 2020),
-    skill(technologies.django, 2024),
+    skill(technologies.nestjs, 2022),
     skill(technologies.vue, 2021),
     skill(technologies.tailwind, 2022),
     skill(technologies.claudeCode, 2024),

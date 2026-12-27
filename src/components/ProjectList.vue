@@ -89,15 +89,6 @@ const projects: Project[] = [
     url: 'https://skillbridge-guilherme-ferreti.laravel.cloud',
   },
   {
-    name: 'Flaskr',
-    description:
-      'Fast, minimal, and practical — Flaskr makes blogging straightforward and enjoyable.',
-    image: image('projects/flaskr.webp'),
-    technologies: [technologies.python, technologies.flask],
-    githubUrl: 'https://github.com/Guilherme-Ferreti/Flaskr',
-    url: null,
-  },
-  {
     name: 'Aleague API',
     description:
       'Create and manage soccer tournaments quickly and easily. Choose from various competition formats, add participating teams, and enter results as you wish.',

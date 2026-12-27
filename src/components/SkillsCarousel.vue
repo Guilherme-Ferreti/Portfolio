@@ -76,12 +76,8 @@ const skills = [
     name: 'Laravel',
   },
   {
-    logo: image('logos/python.svg'),
-    name: 'Python',
-  },
-  {
-    logo: image('logos/django.svg'),
-    name: 'Django',
+    logo: image('logos/nestjs.svg'),
+    name: 'NestJS',
   },
   {
     logo: image('logos/javascript.svg'),
