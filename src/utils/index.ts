@@ -68,10 +68,10 @@ export const technologies = {
     iconPath: image('icons/phpstan.svg'),
     color: '#516CB3',
   },
-  phpunit: {
-    name: 'PHPUnit',
-    iconPath: image('icons/phpunit.svg'),
-    color: '#3C9CD7',
+  automatedTesting: {
+    name: 'Automated Testing',
+    iconPath: image('icons/automated-testing.svg'),
+    color: '#15803D',
   },
   sass: {
     name: 'SASS',
@@ -152,7 +152,7 @@ export const skills = {
     skill(technologies.inertia, 2023),
     skill(technologies.docker, 2022),
     skill(technologies.sass, 2020),
-    skill(technologies.phpunit, 2021),
+    skill(technologies.automatedTesting, 2021),
     skill(technologies.phpstan, 2022),
   ],
 };
