@@ -32,6 +32,21 @@ const projects: Project[] = [
     url: 'https://pokemon-deluxe.laravel.cloud',
   },
   {
+    name: 'Pokémon Deluxe (NestJS)',
+    description:
+      'The Pokémon Deluxe project on a different stack, with NestJS on the back end and Vue.js on the front end.',
+    image: image('projects/pokemon-deluxe.webp'),
+    technologies: [
+      technologies.nestjs,
+      technologies.vue,
+      technologies.tailwind,
+      technologies.typescript,
+      technologies.claudeCode,
+    ],
+    githubUrl: 'https://github.com/Guilherme-Ferreti/Pokemon-Deluxe-Nest-JS',
+    url: null,
+  },
+  {
     name: 'BloomBase',
     description:
       'BloomBase is an educational website designed to make information about common flowers easy to access for everyone.',
